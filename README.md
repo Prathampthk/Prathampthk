@@ -1,33 +1,59 @@
-### Pratham Pathak
+<div align="center">
 
-CS Junior at **Fisk University** • Building at the intersection of **AI, cloud infrastructure, and backend systems**.
+# Hey, I'm Pratham 👋
 
-I care about shipping software that actually gets used—not just tutorial projects that sit in a repo. I like hard problems, clean architecture, and figuring things out as I go.
+**CS Junior @ Fisk University • AI, Cloud & Backend Systems**
 
----
+*I like building software that actually gets used—not just projects that sit in a repo.*
 
-### What I've Shipped
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathampthk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://prathampthk.com.np/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathampthk13@gmail.com)
 
-* **Open Source — [`aws/aws-cdk`](https://github.com/aws/aws-cdk)**  
-  Submitted [`#40120`](https://github.com/aws/aws-cdk/pull/40120) (feature-flagged fix for EC2 VPC Flow Log PascalCase synthesis + integration snapshots) and [`#40119`](https://github.com/aws/aws-cdk/pull/40119) (S3 Object Lock default retention docs).
-* **AI Test Automation Platform — Broadcast Music, Inc. (BMI)** *(Internship)*  
-  Engineered TypeScript/Node.js backend services with **Azure AI Foundry** and **Playwright** to auto-generate test suites—cutting manual test authoring by **70%** and Salesforce REST API test setup from hours to **<5 minutes**.
-* **Cloud-Native Fitness Platform (`ise-lab2-cicd-kapstone`)**  
-  Built on **GCP (Vertex AI, BigQuery)** with Python, Streamlit, and automated CI/CD integration testing.
-* **Non-Profit Platform — Reinstalling Hope**  
-  Built a full-stack **React / Node.js / MongoDB** platform from scratch for 6 rural schools, serving **100+ students** and saving 10+ hours/week in admin workflows.
-* **NASA University Student Launch Initiative**  
-  Wrote Python analysis scripts for the propulsion team to process and validate flight simulation data.
+</div>
 
 ---
 
-### Stack I Reach For
-`Python` • `TypeScript` • `Node.js` • `AWS` • `Azure (AI Foundry, Entra ID)` • `GCP (Vertex AI, BigQuery)` • `Playwright` • `Docker` • `Redis` • `PostgreSQL` • `MongoDB`
+### ⚡ Selected Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>☁️ Open Source — <a href="https://github.com/aws/aws-cdk">aws/aws-cdk</a></strong><br/>
+      <sub>TypeScript • AWS • Cloud Infra</sub><br/><br/>
+      Shipped a feature-flagged fix for EC2 VPC Flow Log synthesis (<a href="https://github.com/aws/aws-cdk/pull/40120">#40120</a>) and S3 Object Lock docs (<a href="https://github.com/aws/aws-cdk/pull/40119">#40119</a>).
+    </td>
+    <td width="50%" valign="top">
+      <strong>🤖 AI Test Automation @ BMI</strong><br/>
+      <sub>TypeScript • Node.js • Azure AI Foundry • Playwright</sub><br/><br/>
+      Built backend services that auto-generate Playwright suites from UI flows—cutting manual authoring by <strong>70%</strong> and API setup to <strong>&lt;5 min</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🏃 Cloud-Native Fitness Platform</strong><br/>
+      <sub>Python • GCP (Vertex AI, BigQuery) • Streamlit • CI/CD</sub><br/><br/>
+      Full-stack social fitness app with AI-generated coaching advice and automated integration testing.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🌍 Reinstalling Hope & NASA USLI</strong><br/>
+      <sub>React • Node.js • MongoDB • Python</sub><br/><br/>
+      Built a platform serving <strong>100+ students</strong> across 6 rural schools, and wrote propulsion flight-simulation analysis scripts for NASA USLI.
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Right Now
-* Diving deeper into **distributed systems** (NGINX, Redis, SQL indexing) and **AI engineering**
-* Targeting **Summer 2027 Software Engineering & AI Engineering Internships**
+### 🧰 Tech Stack
 
-[LinkedIn](https://www.linkedin.com/in/prathampthk) • [Portfolio](https://prathampthk.com.np/) • `prathampthk13@gmail.com`
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,express,react,aws,azure,gcp,docker,redis,postgres,mongodb,git" alt="Tech Stack" />
+</div>
+
+---
+
+### 🔭 Right Now
+- **Exploring:** Distributed systems (NGINX, Redis, SQL indexing) & AI agent tooling
+- **Open to:** Summer 2027 Software Engineering & AI Engineering Internships
+- **Off the clock:** Football (EA Sports FC), portrait photography, and finding the best biryani in Nashville
