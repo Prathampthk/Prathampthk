@@ -1,59 +1,46 @@
-<div align="center">
+## Pratham Pathak
 
-# Hey, I'm Pratham 👋
+CS junior at **Fisk University** working on AI, cloud infrastructure, and backend systems.  
+I care about building software that actually gets used—not just projects that sit in a repo and collect dust.
 
-**CS Junior @ Fisk University • AI, Cloud & Backend Systems**
-
-*I like building software that actually gets used—not just projects that sit in a repo.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathampthk)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://prathampthk.com.np/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathampthk13@gmail.com)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/prathampthk) · [Portfolio](https://prathampthk.com.np/) · [prathampthk13@gmail.com](mailto:prathampthk13@gmail.com)
 
 ---
 
-### ⚡ Selected Work
+### Selected Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>☁️ Open Source — <a href="https://github.com/aws/aws-cdk">aws/aws-cdk</a></strong><br/>
-      <sub>TypeScript • AWS • Cloud Infra</sub><br/><br/>
-      Shipped a feature-flagged fix for EC2 VPC Flow Log synthesis (<a href="https://github.com/aws/aws-cdk/pull/40120">#40120</a>) and S3 Object Lock docs (<a href="https://github.com/aws/aws-cdk/pull/40119">#40119</a>).
-    </td>
-    <td width="50%" valign="top">
-      <strong>🤖 AI Test Automation @ BMI</strong><br/>
-      <sub>TypeScript • Node.js • Azure AI Foundry • Playwright</sub><br/><br/>
-      Built backend services that auto-generate Playwright suites from UI flows—cutting manual authoring by <strong>70%</strong> and API setup to <strong>&lt;5 min</strong>.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🏃 Cloud-Native Fitness Platform</strong><br/>
-      <sub>Python • GCP (Vertex AI, BigQuery) • Streamlit • CI/CD</sub><br/><br/>
-      Full-stack social fitness app with AI-generated coaching advice and automated integration testing.
-    </td>
-    <td width="50%" valign="top">
-      <strong>🌍 Reinstalling Hope & NASA USLI</strong><br/>
-      <sub>React • Node.js • MongoDB • Python</sub><br/><br/>
-      Built a platform serving <strong>100+ students</strong> across 6 rural schools, and wrote propulsion flight-simulation analysis scripts for NASA USLI.
-    </td>
-  </tr>
-</table>
+**AI Test Automation Platform — Broadcast Music, Inc. (BMI)**  
+*TypeScript, Node.js, Azure AI Foundry, Playwright, Cucumber*  
+Interned on the backend team building an AI-powered Salesforce test platform. Wired up Azure AI Foundry to auto-generate Playwright suites from recorded UI flows (cutting manual authoring by 70%) and built a reusable OAuth 2.0 JWT client that dropped API test setup from hours to under 5 minutes.
+
+**Open Source — [aws/aws-cdk](https://github.com/aws/aws-cdk)**  
+*TypeScript, AWS*  
+Contributed a feature-flagged fix for EC2 VPC Flow Log PascalCase synthesis with integration snapshots ([`#40120`](https://github.com/aws/aws-cdk/pull/40120)) and clarified S3 Object Lock default retention docs ([`#40119`](https://github.com/aws/aws-cdk/pull/40119)).
+
+**Cloud-Native Fitness Platform**  
+*Python, GCP (Vertex AI, BigQuery), Streamlit, CI/CD*  
+Built a full-stack social fitness app during CodePath Tech Exchange with AI-generated workout advice and automated integration testing.
+
+**Non-Profit Platform — Reinstalling Hope**  
+*React, Node.js, Express, MongoDB*  
+Built a full-stack platform from scratch for 6 rural schools in Nepal, giving 100+ students computer access and automating admin workflows that saved 10+ hours a week.
+
+**NASA University Student Launch Initiative**  
+*Python*  
+Wrote flight-simulation data analysis scripts for the propulsion team.
 
 ---
 
-### 🧰 Tech Stack
+### Toolbox
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,express,react,aws,azure,gcp,docker,redis,postgres,mongodb,git" alt="Tech Stack" />
-</div>
+- **Languages:** Python, TypeScript, JavaScript, SQL, Java
+- **Cloud & Infra:** AWS, Microsoft Azure (AI Foundry, Entra ID, DevOps), GCP (Vertex AI, BigQuery), Docker, NGINX
+- **Frameworks & Data:** Node.js, Express, React, Playwright, Redis, PostgreSQL, MongoDB
 
 ---
 
-### 🔭 Right Now
-- **Exploring:** Distributed systems (NGINX, Redis, SQL indexing) & AI agent tooling
-- **Open to:** Summer 2027 Software Engineering & AI Engineering Internships
-- **Off the clock:** Football (EA Sports FC), portrait photography, and finding the best biryani in Nashville
+### Currently
+
+- Digging into distributed systems (NGINX, Redis, SQL indexing) and AI agent tooling
+- Looking for **Summer 2027 Software Engineering / AI Engineering Internships**
+- Outside of code: shooting portraits, sweating in EA Sports FC on PS5, and hunting down the best biryani in Nashville
