@@ -1,34 +1,33 @@
-### Hi, I'm Pratham Pathak 👋
+### Pratham Pathak
 
-Computer Science junior at **Fisk University** focused on **AI engineering, cloud infrastructure, and backend systems**.  
-Previously an **AI Test Automation Intern at BMI** (TypeScript, Node.js, Azure AI Foundry, Playwright) and a **2026 Rocket Fellow**.
+CS Junior at **Fisk University** • Building at the intersection of **AI, cloud infrastructure, and backend systems**.
 
----
-
-### 🚀 Currently Working On
-<!-- START_AUTO -->
-- Contributing open-source fixes and documentation to [`aws/aws-cdk`](https://github.com/aws/aws-cdk) (PRs `#40119`, `#40120`)
-- Building distributed backend & AI evaluation tooling (**StreamForge**, **AgentEval**)
-- Preparing for **Summer 2027 Software Engineering Internships**
-<!-- END_AUTO -->
+I care about shipping software that actually gets used—not just tutorial projects that sit in a repo. I like hard problems, clean architecture, and figuring things out as I go.
 
 ---
 
-### 🛠️ Featured Work
-| Project / Contribution | Stack | Focus |
-| :--- | :--- | :--- |
-| **[aws/aws-cdk](https://github.com/aws/aws-cdk)** | TypeScript, AWS | Open-source PRs for EC2 fixes and S3 documentation |
-| **StreamForge** | Python, Cloud, Backend | High-throughput streaming & backend architecture |
-| **AgentEval** | Python, LLMs, AI | Automated evaluation framework for AI agents |
-| **ise-lab2-cicd-kapstone** | Python, Streamlit, CI/CD | Social fitness platform with automated integration testing |
+### What I've Shipped
+
+* **Open Source — [`aws/aws-cdk`](https://github.com/aws/aws-cdk)**  
+  Submitted [`#40120`](https://github.com/aws/aws-cdk/pull/40120) (feature-flagged fix for EC2 VPC Flow Log PascalCase synthesis + integration snapshots) and [`#40119`](https://github.com/aws/aws-cdk/pull/40119) (S3 Object Lock default retention docs).
+* **AI Test Automation Platform — Broadcast Music, Inc. (BMI)** *(Internship)*  
+  Engineered TypeScript/Node.js backend services with **Azure AI Foundry** and **Playwright** to auto-generate test suites—cutting manual test authoring by **70%** and Salesforce REST API test setup from hours to **<5 minutes**.
+* **Cloud-Native Fitness Platform (`ise-lab2-cicd-kapstone`)**  
+  Built on **GCP (Vertex AI, BigQuery)** with Python, Streamlit, and automated CI/CD integration testing.
+* **Non-Profit Platform — Reinstalling Hope**  
+  Built a full-stack **React / Node.js / MongoDB** platform from scratch for 6 rural schools, serving **100+ students** and saving 10+ hours/week in admin workflows.
+* **NASA University Student Launch Initiative**  
+  Wrote Python analysis scripts for the propulsion team to process and validate flight simulation data.
 
 ---
 
-### 🧰 Tech Stack
-**Languages:** Python, TypeScript, JavaScript, SQL, Java  
-**Cloud & Infra:** AWS, Microsoft Azure (AI Foundry, Entra ID, DevOps), GCP (Vertex AI, BigQuery), Docker, NGINX  
-**Frameworks & Tools:** Node.js, Express, React, Playwright, Cucumber BDD, Redis, MongoDB, PostgreSQL
+### Stack I Reach For
+`Python` • `TypeScript` • `Node.js` • `AWS` • `Azure (AI Foundry, Entra ID)` • `GCP (Vertex AI, BigQuery)` • `Playwright` • `Docker` • `Redis` • `PostgreSQL` • `MongoDB`
 
 ---
 
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/prathampthk) • [Portfolio](https://prathampthk.com.np/) • `prathampthk13@gmail.com`
+### Right Now
+* Diving deeper into **distributed systems** (NGINX, Redis, SQL indexing) and **AI engineering**
+* Targeting **Summer 2027 Software Engineering & AI Engineering Internships**
+
+[LinkedIn](https://www.linkedin.com/in/prathampthk) • [Portfolio](https://prathampthk.com.np/) • `prathampthk13@gmail.com`
